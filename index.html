@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Landing Page</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;background:#f7fafc;color:#0f172a}
+    .wrap{max-width:900px;margin:40px auto;padding:20px}
+    .card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 8px 24px rgba(2,6,23,.06)}
+    h1{margin:0 0 8px;font-size:1.6rem}
+    p.lead{margin:0 0 14px;color:#475569}
+    .cta{display:flex;gap:8px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:#2563eb;color:#fff}
+    .btn-outline{background:transparent;border:1px solid #c7d2fe;color:#2563eb}
+    form{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+    input[type="email"]{flex:1;padding:10px;border-radius:10px;border:1px solid #e6eef8;min-width:160px}
+    footer{margin-top:18px;color:#94a3b8;font-size:.9rem;text-align:center}
+    @media(min-width:760px){h1{font-size:2rem}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="main" aria-labelledby="title">
+      <h1 id="title">Your product or offer — headline here</h1>
+      <p class="lead">One short line explaining the main benefit. Keep it simple and clear.</p>
+
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:you@example.com?subject=Interested">Contact</a>
+        <a class="btn btn-outline" href="#signup">Sign up</a>
+      </div>
+
+      <form id="signup" action="mailto:you@example.com" method="post" enctype="text/plain" style="margin-top:12px">
+        <input type="email" name="email" placeholder="you@example.com" required>
+        <button class="btn btn-primary" type="submit">Join</button>
+      </form>
+
+      <footer>© <span id="yr"></span> Your Brand — Built with GitHub Pages</footer>
+    </div>
+  </div>
+
+  <script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+</body>
+</html>
